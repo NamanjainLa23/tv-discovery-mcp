@@ -1,0 +1,140 @@
+.search-page {
+  min-height: 100vh;
+  padding-left: var(--sidebar-width);
+  padding-bottom: 60px;
+}
+
+.search-page__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 24px 24px;
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  transition: border-color var(--transition);
+}
+
+.search-page__bar:focus-within {
+  border-color: var(--accent-border);
+}
+
+.search-page__icon {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.search-page__input {
+  flex: 1;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+}
+
+.search-page__input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-page__clear {
+  padding: 4px;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.search-page__clear:hover {
+  color: var(--text-primary);
+}
+
+.search-page__btn {
+  padding: 8px 20px;
+  background: var(--accent);
+  color: white;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: background var(--transition);
+}
+
+.search-page__btn:hover {
+  background: #0090cc;
+}
+
+.search-page__status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 60px 24px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.search-page__results {
+  padding: 0 24px;
+}
+
+.search-page__results-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-page__count {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.search-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.search-page__card {
+  text-align: left;
+  padding: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 2px solid transparent;
+  background: var(--bg-card);
+  transition: all var(--transition);
+}
+
+.search-page__card:hover {
+  transform: scale(1.05);
+  z-index: 5;
+}
+
+.search-page__card--focused {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 16px var(--accent-glow);
+}
+
+.search-page__card-img {
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+}
+
+.search-page__card-title {
+  padding: 6px 8px 2px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.search-page__card-meta {
+  padding: 0 8px 8px;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}

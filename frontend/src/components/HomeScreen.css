@@ -1,0 +1,119 @@
+.home-screen {
+  min-height: 100vh;
+  padding-left: var(--sidebar-width);
+}
+
+.home-screen__hero {
+  position: relative;
+  height: 50vh;
+  min-height: 320px;
+  background:
+    url('https://placehold.co/1920x800/1a3a4a/5599aa?text=Mountain+Landscape') center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+}
+
+.home-screen__hero-gradient {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, var(--bg-primary) 0%, rgba(18,18,18,0.3) 50%, rgba(18,18,18,0.1) 100%),
+    linear-gradient(to right, rgba(18,18,18,0.5) 0%, transparent 60%);
+}
+
+.home-screen__branding {
+  position: relative;
+  z-index: 1;
+  padding: 0 0 40px 48px;
+}
+
+.home-screen__logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.home-screen__title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -0.5px;
+}
+
+.home-screen__subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.home-screen__subtitle2 {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.home-screen__apps {
+  display: flex;
+  gap: 12px;
+  padding: 30px 48px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.home-screen__apps::-webkit-scrollbar {
+  display: none;
+}
+
+.home-screen__app {
+  flex-shrink: 0;
+  padding: 0;
+  transition: transform var(--transition);
+}
+
+.home-screen__app:hover,
+.home-screen__app--focused {
+  transform: scale(1.1);
+}
+
+.home-screen__app-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: box-shadow var(--transition);
+}
+
+.home-screen__app:hover .home-screen__app-icon,
+.home-screen__app--focused .home-screen__app-icon {
+  box-shadow: 0 0 0 3px var(--accent-border), 0 0 20px var(--accent-glow);
+}
+
+.home-screen__app-logo {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-align: center;
+  line-height: 1.2;
+  padding: 4px;
+}
+
+.home-screen__recs {
+  padding: 20px 48px 60px;
+}
+
+.home-screen__recs-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.home-screen__recs-empty {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  padding: 40px 0;
+}
