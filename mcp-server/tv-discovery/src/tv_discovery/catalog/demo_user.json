@@ -1,0 +1,5 @@
+{
+  "user_id": "demo",
+  "liked": ["Inception", "The Dark Knight", "Interstellar", "The Office", "Friends", "Brooklyn Nine-Nine"],
+  "watched": ["Breaking Bad", "Stranger Things", "Top Gun: Maverick", "Dune", "The Avengers"]
+}

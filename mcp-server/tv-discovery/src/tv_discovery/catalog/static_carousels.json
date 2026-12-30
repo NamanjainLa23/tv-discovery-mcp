@@ -1,0 +1,12 @@
+[
+  {"id": "trending",  "title": "Trending Now",        "filter": {}},
+  {"id": "movies",    "title": "Popular Movies",      "filter": {"type": "Movie"}},
+  {"id": "series",    "title": "Popular Series",      "filter": {"type": "Series"}},
+  {"id": "family",    "title": "Family & Kids",       "filter": {"max_age_rating": "PG", "genres": ["Family", "Kids"]}},
+  {"id": "bollywood", "title": "Bollywood Hits",      "filter": {"languages": ["hi"]}},
+  {"id": "south",     "title": "South Indian Cinema", "filter": {"languages": ["ta", "te", "ml"]}},
+  {"id": "comedy",    "title": "Comedy Picks",        "filter": {"genres": ["Comedy"]}},
+  {"id": "action",    "title": "Action & Adventure",  "filter": {"genres": ["Action", "Adventure", "Action & Adventure"]}},
+  {"id": "drama",     "title": "Drama",               "filter": {"genres": ["Drama"]}},
+  {"id": "scifi",     "title": "Sci-Fi & Fantasy",    "filter": {"genres": ["Science Fiction", "Sci-Fi & Fantasy", "Fantasy"]}}
+]
