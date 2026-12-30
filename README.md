@@ -110,3 +110,6 @@ ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_personal -T git@github.com
 
 GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_personal" \
   git push -u origin main
+
+cd frontend -> npm run dev
+cd tv-discovery-mcp/mcp-server/tv-discovery -> uv run tv-discovery
