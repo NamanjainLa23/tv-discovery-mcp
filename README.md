@@ -100,3 +100,13 @@ The server only sees what the model sends in tool calls. Playbook rules keep car
 ## Attribution
 
 This product uses the TMDB API but is not endorsed or certified by TMDB. Poster images are served from the TMDB image CDN.
+
+
+
+git -c user.name="NamanjainLa23" -c user.email="namanjain363@gmail.com" \
+  commit -m "Add TV demo frontend (React + Vite)"
+
+ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_personal -T git@github.com
+
+GIT_SSH_COMMAND="ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519_personal" \
+  git push -u origin main
